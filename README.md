@@ -35,7 +35,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions)
+- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/product-list-with-cart-87NAppg_wX)
 - Live Site URL: [GitHub Pages](https://rahulpaul127.github.io/product-list-with-cart-main/)
 
 ## My process
